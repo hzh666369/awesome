@@ -1,9 +1,9 @@
-# Creating Your Own List
+# 创建您自己的列表
 
-- Read the [Awesome manifesto](awesome.md) and [list guidelines](pull_request_template.md) and ensure your list complies.
-- Search this list before making a new one, as yours may be a duplicate. If it is, try and contribute to the best one instead of making your own.
-- You might find [this Yeoman generator](https://github.com/dar5hak/generator-awesome-list) useful.
-- **Wait at least 30 days after creating a list before submitting it, to give it a chance to mature.**
-- **Make sure you read the [list guidelines](pull_request_template.md) again before submitting a pull request for your list to be added here.**
+- 请阅读 [Awesome 宣言](awesome.md) 和[列表指南](pull_request_template.md)，并确保您的列表符合要求。
+- 在创建新列表之前，请先搜索此列表，因为您的列表可能与现有的重复。如果是这样，请尝试为现有的最佳列表做出贡献，而不是创建自己的列表。
+- 您可能会发现 [这个 Yeoman 生成器](https://github.com/dar5hak/generator-awesome-list) 很有用。
+- **在创建列表后至少等待 30 天再提交，以给它一个成熟的机会。**
+- **在提交 pull request 之前，请务必再次阅读[列表指南](pull_request_template.md)。**
 
-Thanks for being awesome! 😎
+感谢您的支持！😎

@@ -1,22 +1,22 @@
-# The awesome manifesto
+# Awesome 宣言
 
-If you want your list to be included in `awesome`, try to only include actual awesome stuff in your list. After all, it's a curation, not a collection.
+如果你想让自己创建的列表被纳入 `awesome`，请尽量只把真正很棒的内容列入列表。毕竟，这是一个精选列表，而不是一个简单的收集。
 
-But **what is awesome?**
+但是，**什么才是真正的 awesome？**
 
-## Only awesome is awesome
+## 只有真正棒的内容才是 awesome
 
-Research if the stuff you're including is actually awesome. Only put stuff on the list that you or another contributor can personally recommend. You should rather leave stuff out than include too much.
+在把内容列入列表之前，先研究一下它是否真的很棒。只把你或其他贡献者能够亲自推荐的内容列入列表。你应该宁可遗漏一些内容，也不要列入太多。
 
-## Awesome badge
+## Awesome 徽章
 
-This badge is for Awesome lists.
+这个徽章用于 Awesome 列表。
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![Awesome](https://awesome.re/badge-flat.svg)](https://awesome.re)
 [![Awesome](https://awesome.re/badge-flat2.svg)](https://awesome.re)
 
-Add an awesome badge to the top of your list, right next to the title. [Example](https://github.com/sindresorhus/awesome-nodejs). You can choose either the regular badge or the flat one.
+请在列表顶部、标题旁边添加 awesome 徽章。[示例](https://github.com/sindresorhus/awesome-nodejs)。你可以选择普通徽章或扁平徽章。
 
 ```md
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
@@ -24,62 +24,62 @@ Add an awesome badge to the top of your list, right next to the title. [Example]
 [![Awesome](https://awesome.re/badge-flat2.svg)](https://awesome.re)
 ```
 
-You are allowed to use the badge on lists not included here and also on private lists.
+你可以在未收录于此的列表以及私有列表上使用此徽章。
 
-*The badges should not be modified in any way.*
+*徽章不应以任何方式修改。*
 
-## Awesome mentioned badge
+## Awesome 提及徽章
 
-This badge is intended for projects featured in an Awesome list (**not for Awesome lists themselves**). For example, the [Chalk](https://github.com/chalk/chalk) project could feature this badge because it's listed in [Awesome Node.js](https://github.com/sindresorhus/awesome-nodejs). It's totally optional for projects, but it's a nice way to show they've been featured in an Awesome list. You can choose either the regular badge or the flat one.
+这个徽章旨在用于被 Awesome 列表收录的项目（**不适用于 Awesome 列表本身**）。例如，[Chalk](https://github.com/chalk/chalk) 项目可以展示这个徽章，因为它被列在 [Awesome Node.js](https://github.com/sindresorhus/awesome-nodejs) 中。项目使用这个徽章是完全可选的，但这是一个很好的方式来展示它们已被 Awesome 列表收录。你可以选择普通徽章或扁平徽章。
 
 [![Mentioned in Awesome](https://awesome.re/mentioned-badge.svg)](https://awesome.re)
 [![Mentioned in Awesome](https://awesome.re/mentioned-badge-flat.svg)](https://awesome.re)
 
-**Fill in the placeholders (Name and URL):**
+**请填写占位符（名称和 URL）：**
 
 ```md
-[![Mentioned in Awesome <INSERT LIST NAME>](https://awesome.re/mentioned-badge.svg)](https://github.com/<INSERT LIST URL>)
-[![Mentioned in Awesome <INSERT LIST NAME>](https://awesome.re/mentioned-badge-flat.svg)](https://github.com/<INSERT LIST URL>)
+[![Mentioned in Awesome <插入列表名称>](https://awesome.re/mentioned-badge.svg)](https://github.com/<插入列表 URL>)
+[![Mentioned in Awesome <插入列表名称>](https://awesome.re/mentioned-badge-flat.svg)](https://github.com/<插入列表 URL>)
 ```
 
-Example:
+示例：
 
 ```md
 [![Mentioned in Awesome Node.js](https://awesome.re/mentioned-badge.svg)](https://github.com/sindresorhus/awesome-nodejs)
 ```
 
-If you're an Awesome list maintainer, you could encourage projects in your list to add the badge.
+如果你是 Awesome 列表的维护者，你可以鼓励列表中的项目添加这个徽章。
 
-*The badges should not be modified in any way.*
+*徽章不应以任何方式修改。*
 
-## Comment on why something is awesome
+## 注释说明为什么某些内容很棒
 
-Apart from suggesting a particular item on your list, you should also inform your readers *why* it's on the list and how they will benefit from it.
+除了在列表中推荐特定项目外，你还应该告诉读者*为什么*它会在列表中，以及他们将如何从中受益。
 
-## Make it clear what the list is about
+## 明确说明列表的主题
 
-Have a succinct description at the top of your readme. Make sure your list covers a certain scope and nothing else. Link to other awesome lists if you think they already cover a certain subject well enough.
+在 readme 顶部有一个简洁的描述。确保你的列表涵盖某个范围，而不是其他。如果你认为其他 awesome 列表已经很好地涵盖了某个主题，可以链接到它们。
 
-## Pay attention to grammar
+## 注意语法
 
-Ensure your list is grammatically correct, typo-free and has no Markdown formatting errors. This should also apply to pull requests.
+确保你的列表在语法上正确，没有拼写错误，也没有 Markdown 格式错误。Pull request 也应该遵循这一点。
 
-## Choose an appropriate license
+## 选择适当的许可证
 
-Keep in mind that if you [haven't selected a license](https://choosealicense.com/no-license/), it basically means the people are *not* allowed to reproduce, distribute or create derivative works.
+请记住，如果你没有[选择许可证](https://choosealicense.com/no-license/)，这基本上意味着人们*不允许*复制、分发或创建衍生作品。
 
-[Creative Commons licenses](https://creativecommons.org/) are perfect for this purpose. **We would recommend [`CC0`](https://creativecommons.org/publicdomain/zero/1.0/).** Code licenses like MIT, BSD, GPL, and so forth are not recommended.
+[知识共享许可证](https://creativecommons.org/)非常适合这个目的。**我们推荐使用 [`CC0`](https://creativecommons.org/publicdomain/zero/1.0/)。** 不推荐使用 MIT、BSD、GPL 等代码许可证。
 
-## Include contribution guidelines
+## 包含贡献指南
 
-People who are contributing to your list should have a clear understanding of how they should do so.
+为你的列表做出贡献的人应该清楚地了解他们应该如何做。
 
-If you don't feel like writing one from scratch, feel free to take our [contributing.md](contributing.md) and modify it to your own needs.
+如果你不想从头开始编写，可以随意使用我们的 [contributing.md](contributing.md) 并根据自己的需要对其进行修改。
 
-## Stylize your list properly
+## 正确格式化你的列表
 
-Create a [table of contents](https://github.com/sindresorhus/stuff/blob/main/toc-generators.md), organize the content into different categories, and use images if suitable. Ensure all entries are consistent (e.g. all entry descriptions end in a `.`).
+创建一个[目录](https://github.com/sindresorhus/stuff/blob/main/toc-generators.md)，将内容组织成不同的类别，并在合适的情况下使用图像。确保所有条目一致（例如，所有条目描述都以 `.` 结尾）。
 
-## Accept other people's opinion
+## 接受他人的意见
 
-If you're an owner of the list, respect other people's opinions. If there are plenty of users not agreeing with your decision, give it a second thought.
+如果你列表的所有者，请尊重他人的观点。如果有很多用户不同意你的决定，请重新考虑。
